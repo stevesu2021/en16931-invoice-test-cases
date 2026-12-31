@@ -1,0 +1,9 @@
+file,CEN EN 16931 1.3.17 failed assertions,Peppol UBL 3.0.22 additional failed assertions,Toolkit parse,BT-115 EUR,BT-131 CII EUR,CII quantity H87,Simulated CII net at 6 price decimals EUR
+cii-24.xml,none,not run,not run,,75.63,24,75.63
+cii-24000.xml,none,not run,not run,,75.63,24000,75.62
+cii-240000.xml,none,not run,not run,,75.63,240000,75.60
+ubl-both.xml,BR-CO-16,none,parsed,16.00,,,
+ubl-cent.xml,BR-CO-16,none,parsed,16.00,,,
+ubl-control.xml,none,none,parsed,15.99,,,
+ubl-duplicate.xml,none,none,parsed,15.99,,,
+ubl-missing.xml,BR-21,none,rejected (line 2 ID missing),15.99,,,
