@@ -2,9 +2,9 @@
 
 A one-cent difference can come from the payable amount **in the XML** or from a unit price rounded **during import**. These eight synthetic invoices help you tell the two apart. Use an isolated test company. Never send these samples to a live network or post them to your books.
 
-[Download the eight XML files with expected results](https://github.com/stevesu2021/en16931-invoice-test-cases/archive/refs/heads/main.zip) · [View expected.csv](expected.csv)
+[Download the eight XML files with expected results](https://github.com/stevesu2021/en16931-invoice-test-cases/releases/download/v1.0.0/en16931-invoice-test-cases-v1.0.0.zip) · [View expected.csv](expected.csv)
 
-**No setup?** [Run Docuferry’s free €595 batch demo](https://docuferry.com/en16931-invoice-check#ubl-regression). It uses a separate set of built-in invoices. We develop Docuferry.
+**No setup?** [Run Docuferry’s free €595 batch demo](https://docuferry.com/en16931-invoice-check?via=github_cases#ubl-regression). It uses a separate set of built-in invoices. We develop Docuferry.
 
 ## Five UBL invoices for parser and rule tests
 
