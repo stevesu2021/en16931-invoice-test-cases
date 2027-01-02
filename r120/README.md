@@ -2,6 +2,18 @@
 
 A customer pays €0.10 per unit including 6% VAT. The ERP exports a net unit price. How many places does that price need for these quantities?
 
+**[Reproduce the €0.03 gap in the browser](https://docuferry.com/en16931-invoice-check?via=github_cases#peppol-r120)**
+
+Use the discounted invoice **Q75000-D10**. Under **Try my amounts**, check these six inputs in order. Enter them if the calculator opens on a different example.
+
+| Quantity | Net unit price | Line net | Base quantity | Charges | Allowances |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 75000 | 0.094340 | 6367.92 | 1 | 0 | 707.55 |
+
+The gap is €0.03, above the €0.02 tolerance. Change only the unit price to `0.09433962`. The gap falls to €0.0015. The discount is already in the allowance.
+
+We develop Docuferry. This calculator is free and needs no invoice upload. For a separate batch check, [find a missing invoice in the €595 demo](https://docuferry.com/en16931-invoice-check?via=github_cases#ubl-regression). Checking your own batches is paid.
+
 These are synthetic UBL invoices for an isolated test environment. Never send them through a live access point or post them to a ledger. The two folders contain alternate exports of the same three invoice IDs. Test them separately.
 
 ## Run the comparison

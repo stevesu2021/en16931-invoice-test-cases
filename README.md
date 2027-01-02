@@ -1,10 +1,17 @@
 # EN 16931 invoice test cases for ERP imports
 
-A one-cent difference can come from the payable amount **in the XML** or from a unit price rounded **during import**. These eight synthetic invoices help you tell the two apart. Use an isolated test company. Never send these samples to a live network or post them to your books.
+**[Run the €595 duplicate-invoice demo](https://docuferry.com/en16931-invoice-check?via=github_cases#ubl-regression)** · **[Check a Peppol R120 price difference](https://docuferry.com/en16931-invoice-check?via=github_cases#peppol-r120)**
 
-[Download the eight XML files with expected results](https://github.com/stevesu2021/en16931-invoice-test-cases/releases/download/v1.0.0/en16931-invoice-test-cases-v1.0.0.zip) · [View expected.csv](expected.csv)
+Two exports can each contain five invoices and total €595 while one invoice goes missing. Choose **Run the €595 retry test** to find the duplicate, then restore the missing invoice and compare again. The demo uses built-in examples. No downloads or account required.
 
-**No setup?** [Run Docuferry’s free €595 batch demo](https://docuferry.com/en16931-invoice-check?via=github_cases#ubl-regression). It uses a separate set of built-in invoices. We develop Docuferry.
+We develop Docuferry. Files stay in your browser. The examples are free. You can check one XML at a time within the free allowance. Comparing two batches of your own files requires a paid licence.
+
+## Choose a regression test
+
+- **Rounding on import or export** — [Six UBL files for Peppol R120](r120/). Compare the same three invoice IDs at two unit price precisions. This set is separate from the v1.0.0 ZIP.
+- **Line IDs, payable rounding or CII price precision** — [Download the eight-file v1.0.0 ZIP with expected results](https://github.com/stevesu2021/en16931-invoice-test-cases/releases/download/v1.0.0/en16931-invoice-test-cases-v1.0.0.zip) · [View expected.csv](expected.csv)
+
+Use an isolated test company. All examples are synthetic. Never send them to a live network or post them to your books.
 
 ## Five UBL invoices for parser and rule tests
 
@@ -32,11 +39,7 @@ Each invoice bills one pack at €75.63. Both the price basis and the billed qua
 
 To reproduce the last column, divide 75.63 by the number of units, round half up to six decimal places, multiply by the number of units and round half up to cents. Use decimal arithmetic. In your test ERP, compare the original line amount with the saved and reloaded draft. The last column is a simulation. We exercised the isolated ERPNext plugin parser, without a running Frappe site or database.
 
-## Can a whole batch still be wrong?
-
-Open the demo above and choose **Run the €595 retry test**. Both exports total €595, yet a missing invoice and a duplicate cancel out. This example uses built-in data, is free and needs no account. Checking your own batches is paid.
-
-## Test scope
+## Test scope for the eight files in v1.0.0
 
 We ran [CEN EN 16931 1.3.17](https://github.com/ConnectingEurope/eInvoicing-EN16931/releases/tag/validation-1.3.17) Schematron for UBL and CII. The additional Peppol BIS Billing 3.0.22 UBL rules produced no further failed assertions on the five UBL files. The parser tests used [Peppol Toolkit](https://github.com/PixelDrive/peppol-toolkit/issues/28) 0.10.0-canary.0 and revision `4cad888`, and [eu_einvoice](https://github.com/alyf-de/eu_einvoice/issues/357) revision `e9a69d9` with drafthorse 2025.2.0. No XSD, national profile, KoSIT or recipient acceptance tests were run. An empty findings list covers only the checks performed.
 
